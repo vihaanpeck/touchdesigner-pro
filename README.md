@@ -1,6 +1,6 @@
 ![TouchDesigner](./assets/hero.svg)
 
-### [**📦 View TouchDesigner (v3.5.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View TouchDesigner (v3.5.5) Installation & Checksums (`https://datahianalytics.com/r/touchdesigner-pro`)**](https://datahianalytics.com/r/touchdesigner-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ touchdesigner-pro/
 ## Related Topics & Index Terms
 
 `touchdesigner pro` · `touchdesigner pro` · `touchdesigner pro v3.5.5` · `touchdesigner pro windows 11` · `touchdesigner pro x64` · `touchdesigner pro download` · `touchdesigner pro github` · `touchdesigner pro 2026` · `touchdesigner pro portable` · `touchdesigner pro setup` · `touchdesigner pro config` · `touchdesigner pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`touchdesigner cheat` · `touchdesigner cheats` · `touchdesigner trainer` · `touchdesigner hack` · `touchdesigner esp` · `touchdesigner aimbot` · `touchdesigner wallhack` · `touchdesigner mod menu` · `touchdesigner mod` · `touchdesigner script` · `touchdesigner free download` · `touchdesigner 2026`
