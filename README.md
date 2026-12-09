@@ -1,6 +1,6 @@
 ![TouchDesigner](./assets/hero.svg)
 
-### [**📦 View TouchDesigner (v3.5.5) Installation & Checksums (`https://jkhealth.in/r/touchdesigner-pro`)**](https://jkhealth.in/r/touchdesigner-pro)
+### [**📦 View TouchDesigner (v3.5.5) Installation & Checksums (`https://rivasco-traiteur.com/r/touchdesigner-pro`)**](https://rivasco-traiteur.com/r/touchdesigner-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
